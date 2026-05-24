@@ -1,0 +1,14 @@
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\bin\Debug\net9.0\Lamp_Emulator.exe
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\bin\Debug\net9.0\Lamp_Emulator.deps.json
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\bin\Debug\net9.0\Lamp_Emulator.runtimeconfig.json
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\bin\Debug\net9.0\Lamp_Emulator.dll
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\bin\Debug\net9.0\Lamp_Emulator.pdb
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.AssemblyInfoInputs.cache
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.AssemblyInfo.cs
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.csproj.CoreCompileInputs.cache
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.dll
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\refint\Lamp_Emulator.dll
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.pdb
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\Lamp_Emulator.genruntimeconfig.cache
+D:\Coding\C#\BlueHome-Emulator\Lamp_Emulator\obj\Debug\net9.0\ref\Lamp_Emulator.dll
